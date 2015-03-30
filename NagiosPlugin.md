@@ -1,6 +1,6 @@
 # Introduction #
 
-Nagios plug-ins are part of this project and they will be documented in this page.
+Nagios plug-in is part of this project and they will be documented in this page.
 
 ## Siebel Components Monitoring ##
 
@@ -27,4 +27,4 @@ Below there are some screen-shots taken from the Nagios screens showing informat
 
 ![http://siebel-monitoring-tools.googlecode.com/files/Nagios%20Core%20-%20Mozilla%20Firefox_2012-06-26_12-35-55.png](http://siebel-monitoring-tools.googlecode.com/files/Nagios%20Core%20-%20Mozilla%20Firefox_2012-06-26_12-35-55.png)
 
-The NagiosPluginSiebelRemote plug-in should have the same behavior as shown in the screen-shots of SiebelSrvrmgrNagios.
+The NagiosPluginSiebelRemote plug-in should have the same behaviour as shown in the screen-shots of SiebelSrvrmgrNagios.
