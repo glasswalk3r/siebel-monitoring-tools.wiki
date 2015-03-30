@@ -19,8 +19,8 @@ Currently, this projects provides:
   * An API to connect and retrieve data from a Siebel Enterprise: this API allows connect to a Siebel Enterprise, execute commands, parse the generated output and do something (hopefully) useful with it. This API is available for download from [CPAN](http://www.cpan.org/) and much more information can be obtained from the documentation available [here](http://search.cpan.org/perldoc?Siebel::Srvrmgr).
   * Besides comparing status (the expect and the current one) you can also check much time a component or tasks executed (or is still executing if that's the case).
   * For UNIX-like operational system you can fetch how much memory and CPU a Siebel component is consuming (snapshots).
-  * Two Nagios plug-ins. Please check out the NagiosPlugins wiki for more details.
-  * There are also proofs of concept implementations available in the [distribution](http://search.cpan.org/perldoc?Siebel::Srvrmgr) at CPAN. The SiebelSrvrmgrExporter is a handy tool with absolutely minimum configuration.
+  * Two Nagios plug-ins. Please check out the [SiebelSrvrmgrNagios](https://github.com/glasswalk3r/siebel-monitoring-tools/wiki/SiebelSrvrmgrNagios) wiki for more details.
+  * There are also proofs of concept implementations available in the [distribution](http://search.cpan.org/perldoc?Siebel::Srvrmgr) at CPAN. The [SiebelSrvrmgrExporter](https://github.com/glasswalk3r/siebel-monitoring-tools/wiki/SiebelSrvrmgrExporter) is a handy tool with absolutely minimum configuration.
 
 # What is not ready yet #
 
@@ -30,9 +30,9 @@ The SNMP MIB is still a goal for the project, but it was not started yet.
 
 Project contribution is not just code! There is need for testing, reporting bugs, asking for features and even documentation. Feel free to contact the project owner for details if you would like to join the project.
 
-Currently, there is a important area to help that is provide output from different Siebel versions from the `srvrmgr`. This task is **very** easy to accomplish and it will help improve the parsers from the currently API. If you like to help, please check the wiki SrvrmgrOutput for more details.
+Currently, there is a important area to help that is provide output from different Siebel versions from the `srvrmgr`. This task is **very** easy to accomplish and it will help improve the parsers from the currently API. If you like to help, please check the wiki [SrvrmgrOutput](https://github.com/glasswalk3r/siebel-monitoring-tools/wiki/SrvrmgrOutput) for more details.
 
-If coding is your area, please see DeveloperNotes for details about helping developing the project.
+If coding is your area, please see [DeveloperNotes](https://github.com/glasswalk3r/siebel-monitoring-tools/wiki/DeveloperNotes) for details about helping developing the project.
 
 # Commercial support #
 
