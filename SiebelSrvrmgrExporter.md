@@ -8,7 +8,7 @@ This is quite handy if you need to migrate customized components from an environ
 
 # Details #
 
-**Attention**: this programs uses the class Siebel::Srvrmgr::Daemon::Heavy class to connect to a Siebel Enterprise, which means that it will use a lot IPC, which means that you be careful to rely on that if your operation system does not support well IPC (like Microsoft Windows).
+**Attention**: this program uses the class Siebel::Srvrmgr::Daemon::Heavy class to connect to a Siebel Enterprise, which means that it will do a lot IPC with `srvrmgr` program, which means that you should be careful to rely on that if your operation system does not support well IPC (like Microsoft Windows).
 
 The command line options information from the online help:
 
