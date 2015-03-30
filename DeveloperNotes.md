@@ -27,9 +27,9 @@ This is a Perl project, so any developer should be comfortable dealing with:
 
 Regarding code style, the default configuration of the of the Perl-Support vim plug-in should work just fine. Of course, I'm not trying to say that is obligatory to use Vim or any other text editor: just try to stick with one code style helps a lot about code quality. Perl-Support can be reached at http://vim.sourceforge.net/scripts/script.php?script_id=556.
 
-Do comment your code when committing to SVN: this helps a lot.
+Do comment your code when committing to Github: this helps a lot.
 
-Perl does not enforces practices and programming style ([TMTOWTDI](http://en.wikipedia.org/wiki/There%27s_more_than_one_way_to_do_it)), but this does not means that every way is useful besides obfuscate code contests. The book "Perl Best Practices" is a very good reference and quite recommended. The [Perltidy](http://perltidy.sourceforge.net/) plug-in for Vim helps a lot too.
+Perl does not enforce programming practices and style ([TMTOWTDI](http://en.wikipedia.org/wiki/There%27s_more_than_one_way_to_do_it)), but this does not mean that every way is a good one (or good to read) besides obfuscate code contests. The book "Perl Best Practices" is a very good reference and quite recommended. The [Perltidy](http://perltidy.sourceforge.net/) plug-in for Vim helps a lot too.
 
 # Mailing list #
 
