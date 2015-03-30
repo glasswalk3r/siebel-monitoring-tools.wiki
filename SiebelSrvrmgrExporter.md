@@ -8,6 +8,8 @@ This is quite handy if you need to migrate customized components from an environ
 
 # Details #
 
+**Attention**: this programs uses the class Siebel::Srvrmgr::Daemon::Heavy class to connect to a Siebel Enterprise, which means that it will use a lot IPC, which means that you be careful to rely on that if your operation system does not support well IPC (like Microsoft Windows).
+
 The command line options information from the online help:
 
 ![http://siebel-monitoring-tools.googlecode.com/files/export_comps0.png](http://siebel-monitoring-tools.googlecode.com/files/export_comps0.png)
@@ -36,4 +38,4 @@ Once there, type the commands below:
   1. make
   1. make install
 
-After installed, the export\_comps.pl script will be available in your path. Check out the online documentation to know how to use the program.
+After installed, the export\_comps.pl script will be available in your user execution path. Check out the online documentation to know how to use the program.
