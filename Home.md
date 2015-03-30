@@ -16,15 +16,15 @@ Once the tools can use the `srvrmgr` interactively, there is also no need to con
 
 Currently, this projects provides:
 
-  * An API to connect and retrieve data from a Siebel Enterprise: this API allows connect to a Siebel Enterprise, execute commands, parse the generated output and do something (hopefully) useful with it, like motoring components and tasks. This API is available for download from [CPAN](http://www.cpan.org/) and much more information can be obtained from the documentation available [here](http://search.cpan.org/perldoc?Siebel::Srvrmgr).
+  * An API to connect and retrieve data from a Siebel Enterprise: this API allows connect to a Siebel Enterprise, execute commands, parse the generated output and do something (hopefully) useful with it. This API is available for download from [CPAN](http://www.cpan.org/) and much more information can be obtained from the documentation available [here](http://search.cpan.org/perldoc?Siebel::Srvrmgr).
+  * Besides comparing status (the expect and the current one) you can also check much time a component or tasks executed (or is still executing if that's the case).
+  * For UNIX-like operational system you can fetch how much memory and CPU a Siebel component is consuming (snapshots).
   * Two Nagios plug-ins. Please check out the NagiosPlugins wiki for more details.
   * There are also proofs of concept implementations available in the [distribution](http://search.cpan.org/perldoc?Siebel::Srvrmgr) at CPAN. The SiebelSrvrmgrExporter is a handy tool with absolutely minimum configuration.
 
 # What is not ready yet #
 
 The SNMP MIB is still a goal for the project, but it was not started yet.
-
-The [Siebel::Srvrmgr](http://search.cpan.org/perldoc?Siebel::Srvrmgr) API enable several things to monitor, but until now the monitoring of tasks is not ready yet since there is a known bug to parse the "list tasks" output. This bug is also a issue to get computer resource consumption by components.
 
 # Contributing for the project #
 
