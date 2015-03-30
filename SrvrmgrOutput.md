@@ -22,7 +22,7 @@ Then type:
 
 This command should be executed from a single line inside of `srvrmgr` prompt (and indeed is a very long line). For convenience, this command is also available as a ".Siebel\_svrmgr.pref" file (the dot is part of the filename) in every distribution of the API (see the _examples_ directory after unpacking the tarball). This file is known as a srvrmgr preferences files and may include any customization desired since the login at any Siebel Enterprise. Please check the Siebel documentation for more details about personalization.
 
-The reason for having this configuration is fully explained [here](http://search.cpan.org/~arfreitas/Siebel-Srvrmgr/lib/Siebel/Srvrmgr/ListParser/Output/ListComp.pm).
+The reason for having this configuration is better explained in the Troubleshooting wiki.
 
 Once this is done, it is just a matter to execute the following commands:
 
