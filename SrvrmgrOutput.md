@@ -53,6 +53,6 @@ where:
   * `<`PATH`>`: the complete path to the files.
   * `<`USER`>` the login to be used for authentication. Should be **sadmin** or any other login with the same responsibility of sadmin.
 
-Both files, .Siebel\_svrmgr and list\_cmd.txt, are available at the _examples_ directory at the [SVN repository](http://code.google.com/p/siebel-monitoring-tools/source/browse/#svn%2Ftrunk%2Fexamples).
+Both files, .Siebel\_svrmgr and list\_cmd.txt, are available at the _examples_ directory in the API distribution.
 
-Once you have the file, please create a new [Issue](http://code.google.com/p/siebel-monitoring-tools/issues/list) and attach the output file. Be sure to identify yourself so I can give you the proper credits for helping out.
+Once you have the file, please create a new issue at the project home page and attach the output file. Be sure to identify yourself so I can give you the proper credits for helping out.
