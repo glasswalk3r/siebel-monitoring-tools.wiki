@@ -7,6 +7,10 @@ The Siebel-Srvrmgr download-able tarball (see http://search.cpan.org/perldoc?Sie
 
 Both methods relies in features available in any Perl distribution.
 
+Independently of the method you're going to use, I strongly suggest that you install and use [Perlbrew](http://perlbrew.pl/) if you're in a UNIX-like operational system. That will allow you to not only use a newer Perl interpreter but also avoid messing around with your system wide Perl setup. And you won't need root access to do that.
+
+Every method described here implies that you have direct access to the Internet (yes, there will be a lot of dependencies download from CPAN). If you're using Perlbrew as I recommended, you can make all the setup in other machine (VMs included), create a tarball and transport it for your server. Unpack everything in the same directory structure, configure Perlbrew and start using it.
+
 ## Using directly the Makefile.PL ##
 
 After unpacking the tarball, it is just a matter to go to created folder and type:
