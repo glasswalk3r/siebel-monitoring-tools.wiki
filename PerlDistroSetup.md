@@ -1,5 +1,7 @@
 # Siebel-Srvrmgr setup procedures #
 
+Siebel-Srvrmgr is a project built exclusively with Perl code. It was tested against Perl interpreters from version 5.8.9 to perl-5.22.0 on Linux. It was also tested with Strawberry Perl on Windows.
+
 The Siebel-Srvrmgr download-able tarball (see http://search.cpan.org/perldoc?Siebel::Srvrmgr for it) includes a Makefile.PL to make it easier to install the application. After unpacking the tarball, there are two ways to install it:
 
   * the good and old "perl Makefile.PL; make; make install".
