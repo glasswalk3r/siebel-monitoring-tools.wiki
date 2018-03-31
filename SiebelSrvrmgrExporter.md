@@ -16,22 +16,6 @@ This is quite handy if you need to migrate customized components from an environ
 
 **Attention**: this program uses the class Siebel::Srvrmgr::Daemon::Heavy class to connect to a Siebel Enterprise, which means that it will do a lot IPC with `srvrmgr` program, which means that you should be careful to rely on that if your operation system does not support well IPC (like Microsoft Windows).
 
-The command line options information from the online help:
-
-![http://siebel-monitoring-tools.googlecode.com/files/export_comps0.png](http://siebel-monitoring-tools.googlecode.com/files/export_comps0.png)
-
-A running session: while recovering the data, the program will shown an ASCII progress indicator:
-
-![http://siebel-monitoring-tools.googlecode.com/files/export_comps1.png](http://siebel-monitoring-tools.googlecode.com/files/export_comps1.png)
-
-A result of a running session, using all recovered parameters from the Siebel components that matches the regular expression given:
-
-![http://siebel-monitoring-tools.googlecode.com/files/export_comps2.png](http://siebel-monitoring-tools.googlecode.com/files/export_comps2.png)
-
-A result of a running session, using all recovered parameters **with values** from the Siebel components that matches the regular expression given. Please notice that the generated output is considerable shorter than exporting all parameters:
-
-![http://siebel-monitoring-tools.googlecode.com/files/export_comps3.png](http://siebel-monitoring-tools.googlecode.com/files/export_comps3.png)
-
 ## Setup ##
 
 First, installing the Siebel-Srvrmgr Perl distribution is a requirement. Check out PerlDistroSetup for details.
