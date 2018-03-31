@@ -1,3 +1,9 @@
+# DISCONTINUED #
+
+This project was discontinued: Siebel::Srvrmgr received important changes on it's API, which in fact also broke Siebel::Srvrmgr::Exporter.
+
+Code will be kept together with the project, but the author has no intention on fixing it. You have been advised. 
+
 # Introduction #
 
 The Siebel-Srvrmgr-Exporter is another proof of concept of usage of the Siebel-Srvrmgr API and it is part of this Perl distribution (see _examples_ directory).
