@@ -1,18 +1,16 @@
-
-
-# Introduction #
+# Introduction
 
 The intention of this page is give more details for developers (and people that would like to contribute with code for the project) and general guidelines about how to contribute of code for this project.
 
-# Details #
+# Details
 
 To provide monitoring of Siebel environments, this project considers obtaining (but no limited to) information from the program `srvrmgr`, which can connect to a Siebel Enterprise and gather several details from the `list` commands available.
 
 To be able to work with the `srvrmgr` program and parsing its output, a general usage API was developed for this end. There are several packages/classes available in the [Siebel::Srvrmgr](http://search.cpan.org/perldoc?Siebel::Srvrmgr) namespace.
 
-The main parser of this API is the [Siebel::Srvrmgr::ListParser](http://search.cpan.org/perldoc?Siebel::Srvrmgr::ListParser) class, which identify the commands and their respective output as read from default output from `srvrmgr` program. This class is a state machine parser and it's different states can be checked below:
+The main parser of this API is the [Siebel::Srvrmgr::ListParser](http://search.cpan.org/perldoc?Siebel::Srvrmgr::ListParser) class, which identify the commands and their respective output as read from default output from `srvrmgr` program. This class is a state machine parser and it's different states can be checked output by generating a PNG with the onliner below:
 
-![http://siebel-monitoring-tools.googlecode.com/files/pretty.png](http://siebel-monitoring-tools.googlecode.com/files/pretty.png)
+`perl -MSiebel::Srvrmgr::ListParser::FSA -e "Siebel::Srvrmgr::ListParser::FSA->export_diagram"`
 
 The supported commands can be checked by seen the subclasses of [Siebel::Srvrmgr::ListParser::Output](http://search.cpan.org/perldoc?Siebel::Srvrmgr::ListParser::Output) superclass.
 
