@@ -10,11 +10,13 @@ To be able to work with the `srvrmgr` program and parsing its output, a general 
 
 The main parser of this API is the [Siebel::Srvrmgr::ListParser](http://search.cpan.org/perldoc?Siebel::Srvrmgr::ListParser) class, which identify the commands and their respective output as read from default output from `srvrmgr` program. This class is a state machine parser and it's different states can be checked output by generating a PNG with the onliner below:
 
-`perl -MSiebel::Srvrmgr::ListParser::FSA -e "Siebel::Srvrmgr::ListParser::FSA->export_diagram"`
+```
+perl -MSiebel::Srvrmgr::ListParser::FSA -e 'Siebel::Srvrmgr::ListParser::FSA->export_diagram'
+```
 
 The supported commands can be checked by seen the subclasses of [Siebel::Srvrmgr::ListParser::Output](http://search.cpan.org/perldoc?Siebel::Srvrmgr::ListParser::Output) superclass.
 
-# Rules of thumb for developing #
+# Rules of thumb for developing
 
 These are very general rules and are open for discussion: having bad definitions are better then none.
 
